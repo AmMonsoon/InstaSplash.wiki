@@ -1,4 +1,3 @@
-# Feature List:
 ## Images:
     C - Add images via AWS S3 or URL, look into drag and drop
     R - See All Images
