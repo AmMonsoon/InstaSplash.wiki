@@ -16,9 +16,9 @@ DB SCHEMA
 | column name | data type | details |
 | ----------- | --------- | --------|  
 | id | integer| not null, primary key |
-| userId| varchar| not null |
+| userId| int| not null |
 | imageUrl | text| not null |
-|caption|integer| not null|
+|caption|text| not null|
 |profilePic| boolean| not null|
 |created_at | datetime | not null|
 |updated-at | datetime | not null|
