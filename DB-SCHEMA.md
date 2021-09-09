@@ -1,5 +1,7 @@
 DB SCHEMA
 
+![image](file:///Users/ammonsoon/Downloads/Instagram_Clone_-_Group.png)
+
 
 # Users
 | column name | data type | details |
