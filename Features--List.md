@@ -43,5 +43,5 @@ Have a designated flag that indicates something is a "Hashtag". Flag makes it so
         Image "Card" that contains like button, comment button, top 3 comments
 *     @Media query for mobile things
 
-
-    Followers: userId is the followee, the person being followed by followee is followingId
+[DB SCHEMA](https://dbdiagram.io/d/6137f85a825b5b0146f79ee7)
+Followers: userId is the followee, the person being followed by followee is followingId
