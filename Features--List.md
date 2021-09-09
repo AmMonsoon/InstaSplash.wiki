@@ -14,7 +14,7 @@
 * Read: Read other comments after clicking an image
 * Delete: Delete comments owned by `User`
 
-## Following/Photo Feed: Ordered by most recently uploaded at the top.
+## Following/Photo Feed:
 * Create: Can see all that images owned by specific `Users` based on follow status
 * Read: Can see all people who you have followed
 * Update/Delete: Unfollow someone
