@@ -1,6 +1,5 @@
 DB SCHEMA
-![Image of database schema](https://i.imgur.com/hVl7mJG.png)  
-[App_Overload DB Diagram](https://dbdiagram.io/d/60f5f9fa4ed9be1c05d38434)
+
 
 # Users
 | column name | data type | details |
