@@ -1,23 +1,23 @@
 ## Images:
-* Create: Add images via desktop or URL, `Users` choice
-* Read: See All Images
-* Update: Edit the image caption
-* Delete: Delete Images if you are owner.
+* _**Create:**_ Add images via desktop or URL, `Users` choice
+* _**Read:**_ See All Images
+* _**Update:**_ Edit the image caption
+* _**Delete:**_ Delete Images if you are owner.
 
 ## Likes:
-* Create: Like an image
-* Read: See images you have liked and number of likes
-* Update/Delete - Unlike an image
+* _**Create:**_ Like an image
+* _**Read:**_ See images you have liked and number of likes
+* _**Update/Delete:**_ Unlike an image
 
 ## Commenting:
-* Create: Create comment for any image 
-* Read: Read other comments after clicking an image
-* Delete: Delete comments owned by `User`
+* _**Create:**_ Create comment for any image 
+* _**Read:**_ Read other comments after clicking an image
+* _**Delete:**_ Delete comments owned by `User`
 
 ## Following/Photo Feed:
-* Create: Can see all that images owned by specific `Users` based on follow status
-* Read: Can see all people who you have followed
-* Update/Delete: Unfollow someone
+* _**Create:**_ Can see all that images owned by specific `Users` based on follow status
+* _**Read:**_ Can see all people who you have followed
+* _**Update/Delete:**_ Unfollow someone
 
 ***
 
@@ -26,9 +26,9 @@
 
 ### Bonus:
 * Direct Messaging:
-* Between two people. LinkedIn as template
+  * Between two people. LinkedIn as template
 * Hashtags:
-* Have a designated flag that indicates something is a "Hashtag"; that "Hashtag" becomes a clickable button that will bring you to the Gallery view of all images with that Hashtag.
+  * Have a designated flag that indicates something is a "Hashtag"; that "Hashtag" becomes a clickable button that will bring you to the Gallery view of all images with that Hashtag.
 
 ### Other features:
 * User Profile:
@@ -49,4 +49,5 @@
 * @Media query for mobile things
 
 [DB SCHEMA](https://dbdiagram.io/d/6137f85a825b5b0146f79ee7)
+
 Followers: userId is the followee, the person being followed by followee is followingId
