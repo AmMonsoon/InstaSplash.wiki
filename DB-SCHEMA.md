@@ -1,6 +1,6 @@
 DB SCHEMA
 
-![image]/Users/ammonsoon/Downloads/Instagram_Clone_-_Group.png)
+
 
 
 # Users
