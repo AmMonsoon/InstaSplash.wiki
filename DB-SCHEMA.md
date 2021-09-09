@@ -1,5 +1,5 @@
 DB SCHEMA
-
+![Image of database schema](https://imgur.com/a/3U4psbj)  
 
 
 
