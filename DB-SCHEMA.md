@@ -7,7 +7,9 @@ DB SCHEMA
 | column name | data type | details |
 | ----------- | --------- | --------|  
 | id | integer| not null, primary key |
-|username| varchar| not null|
+|username| varchar| not null, unique|
+|firstName| varchar| not null|
+|lastName| varchar| not null|
 |password|varchar|not null|
 |email| varchar| not null , unique|
 |created_at | datetime | not null|
